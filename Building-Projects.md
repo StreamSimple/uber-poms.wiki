@@ -17,7 +17,7 @@ Add the following to ```~/.m2/settings.xml```
   </servers>
 ```
 
-This configures the access keys to give you read-only access to StreamSimple maven repository.
+This configures the access keys to give you read-only access to the StreamSimple maven repository.
 
 # Build
 
